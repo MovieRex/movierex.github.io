@@ -549,7 +549,7 @@
   "year": "2014"
  },
  "Birth Rebirth|2023": {
-  "audience": "73%",
+  "audience": "72%",
   "critics": "95%",
   "genres": [
    "Horror",
@@ -2898,6 +2898,7 @@
   "poster": "img/movies/Sinners.jpg",
   "streamers": [
    "Stream",
+   "Netflix",
    "Max"
   ],
   "synopsis": "Trying to leave their troubled lives behind, twin brothers return to their hometown to start again, only to discover that an even greater evil is waiting to welcome them back.",

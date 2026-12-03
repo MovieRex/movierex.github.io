@@ -134,7 +134,8 @@
   "poster": "img/movies/Alien.jpg",
   "streamers": [
    "Stream",
-   "Netflix"
+   "Netflix",
+   "Peacock"
   ],
   "synopsis": "In deep space, the crew of the commercial starship Nostromo is awakened from their cryo-sleep capsules halfway through their journey home to investigate a distress call from an alien vessel. The terror begins when the crew encounters a nest of eggs inside the alien ship. An organism from inside an egg leaps out and attaches itself to one of the crew, causing him to fall into a coma.",
   "title": "Alien",
@@ -612,7 +613,8 @@
   ],
   "poster": "img/movies/Blackkklansman.jpg",
   "streamers": [
-   "Stream"
+   "Stream",
+   "Max"
   ],
   "synopsis": "Ron Stallworth is the first African-American detective to serve in the Colorado Springs Police Department. Determined to make a name for himself, Stallworth bravely sets out on a dangerous mission: infiltrate and expose the Ku Klux Klan. The detective soon recruits a more seasoned colleague, Flip Zimmerman, into the undercover investigation of a lifetime. Together, they team up to take down the extremist hate group as the organization aims to sanitize its rhetoric to appeal to the mainstream.",
   "title": "Blackkklansman",
@@ -1172,6 +1174,7 @@
   "streamers": [
    "Stream",
    "Netflix",
+   "Peacock",
    "Paramount+"
   ],
   "synopsis": "Commodus takes power and strips rank from Maximus, one of the favored generals of his predecessor and father, Emperor Marcus Aurelius, the great stoical philosopher. Maximus is then relegated to fighting to the death in the gladiator arenas.",
@@ -1559,7 +1562,8 @@
   ],
   "poster": "img/movies/InglouriousBasterds.jpg",
   "streamers": [
-   "Stream"
+   "Stream",
+   "Starz"
   ],
   "synopsis": "It is the first year of Germany's occupation of France. Allied officer Lt. Aldo Raine assembles a team of Jewish soldiers to commit violent acts of retribution against the Nazis, including the taking of their scalps. He and his men join forces with Bridget von Hammersmark, a German actress and undercover agent, to bring down the leaders of the Third Reich. Their fates converge with theater owner Shosanna Dreyfus, who seeks to avenge the Nazis' execution of her family.",
   "title": "Inglourious Basterds",
@@ -2461,7 +2465,8 @@
   "poster": "img/movies/Prisoners.jpg",
   "streamers": [
    "Stream",
-   "Apple TV"
+   "Apple TV",
+   "Max"
   ],
   "synopsis": "Keller Dover faces a parent's worst nightmare when his 6-year-old daughter, Anna, and her friend go missing. The only lead is an old motorhome that had been parked on their street. The head of the investigation, Detective Loki, arrests the driver, but a lack of evidence forces Loki to release his only suspect. Dover, knowing that his daughter's life is at stake, decides that he has no choice but to take matters into his own hands.",
   "title": "Prisoners",
@@ -2717,7 +2722,8 @@
   "streamers": [
    "Stream",
    "Prime Video",
-   "Max"
+   "Max",
+   "Paramount+"
   ],
   "synopsis": "Academy Award winning filmmaker Emerald Fennell brings us a beautifully wicked tale of privilege and desire. Struggling to find his place at Oxford University, student Oliver Quick finds himself drawn into the world of the charming and aristocratic Felix Catton, who invites him to Saltburn, his eccentric family's sprawling estate, for a summer never to be forgotten.",
   "title": "Saltburn",
@@ -2733,7 +2739,8 @@
   ],
   "poster": "img/movies/Schindler'sList.jpg",
   "streamers": [
-   "Stream"
+   "Stream",
+   "Peacock"
   ],
   "synopsis": "Businessman Oskar Schindler arrives in Krakow in 1939, ready to make his fortune from World War II, which has just started. After joining the Nazi party primarily for political expediency, he staffs his factory with Jewish workers for similarly pragmatic reasons. When the SS begins exterminating Jews in the Krakow ghetto, Schindler arranges to have his workers protected to keep his factory in operation, but soon realizes that in so doing, he is also saving innocent lives.",
   "title": "Schindler's List",
@@ -2823,6 +2830,7 @@
   "poster": "img/movies/ShutterIsland.jpg",
   "streamers": [
    "Stream",
+   "Apple TV",
    "Paramount+"
   ],
   "synopsis": "The implausible escape of a brilliant murderess brings U.S. Marshal Teddy Daniels and his new partner to Ashecliffe Hospital, a fortress-like insane asylum located on a remote, windswept island. The woman appears to have vanished from a locked room, and there are hints of terrible deeds committed within the hospital walls. As the investigation deepens, Teddy realizes he will have to confront his own dark fears if he hopes to make it off the island alive.",
@@ -3053,7 +3061,8 @@
   "poster": "img/movies/Spotlight.jpg",
   "streamers": [
    "Stream",
-   "Peacock"
+   "Peacock",
+   "Paramount+"
   ],
   "synopsis": "In 2001, editor Marty Baron of The Boston Globe assigns a team of journalists to investigate allegations against John Geoghan, an unfrocked priest accused of molesting more than 80 boys. Led by editor Walter \"Robby\" Robinson, reporters Michael Rezendes, Matt Carroll and Sacha Pfeiffer interview victims and try to unseal sensitive documents. The reporters make it their mission to provide proof of a cover-up of sexual abuse within the Roman Catholic Church.",
   "title": "Spotlight",
@@ -3422,7 +3431,9 @@
   ],
   "poster": "img/movies/TheGrandBudapestHotel.jpg",
   "streamers": [
-   "Stream"
+   "Stream",
+   "Disney+",
+   "Hulu"
   ],
   "synopsis": "In the 1930s, the Grand Budapest Hotel is a popular European ski resort, presided over by concierge Gustave H.. Zero, a junior lobby boy, becomes Gustave's friend and protege. Gustave prides himself on providing first-class service to the hotel's guests, including satisfying the sexual needs of the many elderly women who stay there. When one of Gustave's lovers dies mysteriously, Gustave finds himself the recipient of a priceless painting and the chief suspect in her murder.",
   "title": "The Grand Budapest Hotel",

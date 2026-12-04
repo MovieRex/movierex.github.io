@@ -1919,7 +1919,7 @@
   "year": "2015"
  },
  "Mads|2024": {
-  "audience": "66%",
+  "audience": "67%",
   "critics": "94%",
   "genres": [
    "Horror",
@@ -3283,7 +3283,9 @@
    "Thriller"
   ],
   "poster": "img/movies/TheDeparted.jpg",
-  "streamers": [],
+  "streamers": [
+   "Stream"
+  ],
   "synopsis": "South Boston cop Billy Costigan goes under cover to infiltrate the organization of gangland chief Frank Costello. As Billy gains the mobster's trust, a career criminal named Colin Sullivan infiltrates the police department and reports on its activities to his syndicate bosses. When both organizations learn they have a mole in their midst, Billy and Colin must figure out each other's identities to save their own lives.",
   "title": "The Departed",
   "url": "https://www.rottentomatoes.com/m/departed",

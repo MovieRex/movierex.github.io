@@ -2292,8 +2292,7 @@
   "poster": "img/movies/OnceUponATimeInHollywood.jpg",
   "streamers": [
    "Stream",
-   "Netflix",
-   "Prime Video"
+   "Netflix"
   ],
   "synopsis": "Actor Rick Dalton gained fame and fortune by starring in a 1950s television Western, but is now struggling to find meaningful work in a Hollywood that he doesn't recognize anymore. He spends most of his time drinking and palling around with Cliff Booth, his easygoing best friend and longtime stunt double. Rick also happens to live next door to Roman Polanski and Sharon Tate -- the filmmaker and budding actress whose futures will forever be altered by members of the Manson Family.",
   "title": "Once Upon A Time... In Hollywood",
@@ -2400,8 +2399,8 @@
   "year": "2021"
  },
  "Poor Things|2023": {
-  "audience": "89%",
-  "critics": "90%",
+  "audience": "80%",
+  "critics": "92%",
   "genres": [
    "Comedy",
    "Fantasy",
@@ -2723,7 +2722,6 @@
   "streamers": [
    "Stream",
    "Prime Video",
-   "Max",
    "Paramount+"
   ],
   "synopsis": "Academy Award winning filmmaker Emerald Fennell brings us a beautifully wicked tale of privilege and desire. Struggling to find his place at Oxford University, student Oliver Quick finds himself drawn into the world of the charming and aristocratic Felix Catton, who invites him to Saltburn, his eccentric family's sprawling estate, for a summer never to be forgotten.",
@@ -3342,7 +3340,7 @@
   "year": "2018"
  },
  "The Endless|2017": {
-  "audience": "67%",
+  "audience": "66%",
   "critics": "91%",
   "genres": [
    "Horror",

@@ -1005,7 +1005,8 @@
   ],
   "poster": "img/movies/ExMachina.jpg",
   "streamers": [
-   "Stream"
+   "Stream",
+   "Netflix"
   ],
   "synopsis": "Caleb Smith a programmer at a huge Internet company, wins a contest that enables him to spend a week at the private estate of Nathan Bateman, his firm's brilliant CEO. When he arrives, Caleb learns that he has been chosen to be the human component in a Turing test to determine the capabilities and consciousness of Ava, a beautiful robot. However, it soon becomes evident that Ava is far more self-aware and deceptive than either man imagined.",
   "title": "Ex Machina",
@@ -1047,7 +1048,7 @@
   "year": "1996"
  },
  "Femme|2023": {
-  "audience": "81%",
+  "audience": "82%",
   "critics": "93%",
   "genres": [
    "Mystery",
@@ -1360,7 +1361,7 @@
   "year": "2024"
  },
  "Hidden|2015": {
-  "audience": "62%",
+  "audience": "61%",
   "critics": "83%",
   "genres": [
    "Horror",
@@ -1524,7 +1525,8 @@
   ],
   "poster": "img/movies/Inception.jpg",
   "streamers": [
-   "Stream"
+   "Stream",
+   "Netflix"
   ],
   "synopsis": "Dom Cobb is a thief with the rare ability to enter people's dreams and steal their secrets from their subconscious. His skill has made him a hot commodity in the world of corporate espionage but has also cost him everything he loves. Cobb gets a chance at redemption when he is offered a seemingly impossible task: Plant an idea in someone's mind. If he succeeds, it will be the perfect crime, but a dangerous enemy anticipates Cobb's every move.",
   "title": "Inception",
@@ -1542,7 +1544,8 @@
   ],
   "poster": "img/movies/InfinityPool.jpg",
   "streamers": [
-   "Stream"
+   "Stream",
+   "Netflix"
   ],
   "synopsis": "While staying at an isolated island resort, James and Em are enjoying a perfect vacation of pristine beaches, exceptional staff, and soaking up the sun. But guided by the seductive and mysterious Gabi, they venture outside the resort grounds and find themselves in a culture filled with violence, hedonism, and untold horror. A tragic accident leaves them facing a zero tolerance policy for crime: either you'll be executed, or, if you're rich enough to afford it, you can watch yourself die instead.",
   "title": "Infinity Pool",
@@ -1907,7 +1910,8 @@
   ],
   "poster": "img/movies/MadMax:FuryRoad.jpg",
   "streamers": [
-   "Stream"
+   "Stream",
+   "Netflix"
   ],
   "synopsis": "Years after the collapse of civilization, the tyrannical Immortan Joe enslaves apocalypse survivors inside the desert fortress the Citadel. When the warrior Imperator Furiosa leads the despot's five wives in a daring escape, she forges an alliance with Max Rockatansky, a loner and former captive. Fortified in the massive, armored truck the War Rig, they try to outrun the ruthless warlord and his henchmen in a deadly high-speed chase through the Wasteland.",
   "title": "Mad Max: Fury Road",
@@ -1965,6 +1969,7 @@
   "poster": "img/movies/Mickey17.jpg",
   "streamers": [
    "Stream",
+   "Netflix",
    "Disney+",
    "Max",
    "Hulu"
@@ -1985,7 +1990,8 @@
   "poster": "img/movies/Midsommar.jpg",
   "streamers": [
    "Stream",
-   "Disney+"
+   "Disney+",
+   "Hulu"
   ],
   "synopsis": "A young American couple, their relationship foundering, travel to a fabled Swedish midsummer festival where a seemingly pastoral paradise transforms into a sinister, dread-soaked nightmare as the locals reveal their terrifying agenda.",
   "title": "Midsommar",

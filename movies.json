@@ -2800,7 +2800,7 @@
   "year": "1995"
  },
  "Sharp Corner|2024": {
-  "audience": "49%",
+  "audience": "48%",
   "critics": "92%",
   "genres": [
    "Mystery",
@@ -2828,8 +2828,7 @@
   "poster": "img/movies/ShutterIsland.jpg",
   "streamers": [
    "Stream",
-   "Apple TV",
-   "Paramount+"
+   "Apple TV"
   ],
   "synopsis": "The implausible escape of a brilliant murderess brings U.S. Marshal Teddy Daniels and his new partner to Ashecliffe Hospital, a fortress-like insane asylum located on a remote, windswept island. The woman appears to have vanished from a locked room, and there are hints of terrible deeds committed within the hospital walls. As the investigation deepens, Teddy realizes he will have to confront his own dark fears if he hopes to make it off the island alive.",
   "title": "Shutter Island",
@@ -3538,8 +3537,7 @@
   ],
   "poster": "img/movies/TheLighthouse.jpg",
   "streamers": [
-   "Stream",
-   "Max"
+   "Stream"
   ],
   "synopsis": "Two lighthouse keepers try to maintain their sanity while living on a remote and mysterious New England island in the 1890s.",
   "title": "The Lighthouse",

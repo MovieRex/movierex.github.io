@@ -485,7 +485,8 @@
   ],
   "poster": "img/movies/BerlinSyndrome.jpg",
   "streamers": [
-   "Stream"
+   "Stream",
+   "Prime Video"
   ],
   "synopsis": "A disturbed teacher holds a young photographer captive in his Berlin apartment after bringing her home for a night of romance.",
   "title": "Berlin Syndrome",
@@ -3535,7 +3536,8 @@
   ],
   "poster": "img/movies/TheLighthouse.jpg",
   "streamers": [
-   "Stream"
+   "Stream",
+   "Max"
   ],
   "synopsis": "Two lighthouse keepers try to maintain their sanity while living on a remote and mysterious New England island in the 1890s.",
   "title": "The Lighthouse",
@@ -4047,7 +4049,7 @@
   "year": "2021"
  },
  "Together|2025": {
-  "audience": "75%",
+  "audience": "76%",
   "critics": "89%",
   "genres": [
    "Horror",

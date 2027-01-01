@@ -630,7 +630,6 @@
   "poster": "img/movies/BlinkTwice.jpg",
   "streamers": [
    "Stream",
-   "Prime Video",
    "Paramount+"
   ],
   "synopsis": "When tech billionaire Slater King meets cocktail waitress Frida at his fundraising gala, sparks fly. He invites her to join him and his friends on a dream vacation on his private island. It's paradise. Wild nights blend into sun soaked days and everyone's having a great time. No one wants this trip to end, but as strange things start to happen, Frida begins to question her reality. There is something wrong with this place. She'll have to uncover the truth if she wants to make it out of this party alive.",
@@ -887,7 +886,8 @@
   ],
   "poster": "img/movies/DjangoUnchained.jpg",
   "streamers": [
-   "Stream"
+   "Stream",
+   "Prime Video"
   ],
   "synopsis": "Two years before the Civil War, Django, a slave, finds himself accompanying an unorthodox German bounty hunter named Dr. King Schultz on a mission to capture the vicious Brittle brothers. Their mission successful, Schultz frees Django, and together they hunt the South's most-wanted criminals. Their travels take them to the infamous plantation of shady Calvin Candie, where Django's long-lost wife is still a slave.",
   "title": "Django Unchained",
@@ -969,7 +969,8 @@
   ],
   "poster": "img/movies/EternalSunshineOfTheSpotlessMind.jpg",
   "streamers": [
-   "Stream"
+   "Stream",
+   "Prime Video"
   ],
   "synopsis": "After a painful breakup, Clementine undergoes a procedure to erase memories of her former boyfriend Joel from her mind. When Joel discovers that Clementine is going to extremes to forget their relationship, he undergoes the same procedure and slowly begins to forget the woman that he loved. Directed by former music video director Michel Gondry, the visually arresting film explores the intricacy of relationships and the pain of loss.",
   "title": "Eternal Sunshine of the Spotless Mind",
@@ -1134,10 +1135,7 @@
    "Comedy"
   ],
   "poster": "img/movies/GetOut.jpg",
-  "streamers": [
-   "Stream",
-   "Starz"
-  ],
+  "streamers": [],
   "synopsis": "Now that Chris and his girlfriend, Rose, have reached the meet-the-parents milestone of dating, she invites him for a weekend getaway with Missy and Dean. At first, Chris reads the family's overly accommodating behavior as nervous attempts to deal with their daughter's interracial relationship, but as the weekend progresses, a series of increasingly disturbing discoveries leads him to a truth that he never could have imagined.",
   "title": "Get Out",
   "url": "https://www.rottentomatoes.com/m/get_out",
@@ -1297,7 +1295,8 @@
   ],
   "poster": "img/movies/Haunt.jpg",
   "streamers": [
-   "Stream"
+   "Stream",
+   "Prime Video"
   ],
   "synopsis": "On Halloween, several friends enter an extreme haunted house and quickly discover some of their nightmares are real.",
   "title": "Haunt",
@@ -2996,7 +2995,8 @@
   ],
   "poster": "img/movies/SorryToBotherYou.jpg",
   "streamers": [
-   "Stream"
+   "Stream",
+   "Prime Video"
   ],
   "synopsis": "In an alternate reality of present-day Oakland, Calif., telemarketer Cassius Green finds himself in a macabre universe after he discovers a magical key that leads to material glory. As Green's career begins to take off, his friends and co-workers organize a protest against corporate oppression. Cassius soon falls under the spell of Steve Lift, a cocaine-snorting CEO who offers him a salary beyond his wildest dreams.",
   "title": "Sorry to Bother You",
@@ -3014,8 +3014,7 @@
   ],
   "poster": "img/movies/SourceCode.jpg",
   "streamers": [
-   "Stream",
-   "Prime Video"
+   "Stream"
   ],
   "synopsis": "Helicopter pilot Colter Stevens is part of a top-secret military operation that enables him to experience the last few minutes in the life of Sean Fentress, a man who died in a commuter-train explosion. The purpose of Colter's mission is to learn the identity of the bomber and prevent a similar catastrophe. As Colter lives Sean's final moments, he becomes more certain that he can prevent the first tragedy from occurring -- as long as he doesn't run out of time.",
   "title": "Source Code",
@@ -3614,8 +3613,7 @@
   ],
   "poster": "img/movies/TheNightHouse.jpg",
   "streamers": [
-   "Stream",
-   "Prime Video"
+   "Stream"
   ],
   "synopsis": "Reeling from the unexpected death of her husband, Beth is left alone in the lakeside home he built for her. She tries as best she can to keep it together -- but then nightmares come. Disturbing visions of a presence in the house calling to her, beckoning her with a ghostly allure. Against the advice of her friends, she begins digging into her husband's belongings, yearning for answers. What she finds are secrets both strange and disturbing -- a mystery she's determined to unravel.",
   "title": "The Night House",
@@ -3915,6 +3913,7 @@
   "poster": "img/movies/TheVoices.jpg",
   "streamers": [
    "Stream",
+   "Prime Video",
    "Peacock"
   ],
   "synopsis": "A mentally unhinged factory worker must decide whether to listen to his talking cat and become a killer, or follow his dog's advice to keep striving for normalcy.",
